@@ -12,8 +12,7 @@ Lately, I've been working on CodePulse: connecting the student and lecturer inte
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nodejs,py,fastapi,postgres,docker,aws,git,linux,flutter,unity&amp;perline=6&amp;theme=dark#gh-dark-mode-only" width="360" alt="TypeScript, React, Node.js, Python, FastAPI, PostgreSQL, Docker, AWS, Git, Linux, Flutter and Unity" />
-    <img src="https://skillicons.dev/icons?i=ts,react,nodejs,py,fastapi,postgres,docker,aws,git,linux,flutter,unity&amp;perline=6&amp;theme=light#gh-light-mode-only" width="360" alt="TypeScript, React, Node.js, Python, FastAPI, PostgreSQL, Docker, AWS, Git, Linux, Flutter and Unity" />
+    <img src="https://skillicons.dev/icons?i=ts,react,nodejs,py,fastapi,postgres,docker,aws,git,linux,flutter,unity&amp;perline=6&amp;theme=dark" width="360" alt="TypeScript, React, Node.js, Python, FastAPI, PostgreSQL, Docker, AWS, Git, Linux, Flutter and Unity" />
   </a>
 </p>
 
